@@ -3,11 +3,11 @@ const assert=require('node:assert/strict');
 const waitSite=require('./wait-site.cjs');
 const fs=require('node:fs');fs.mkdirSync('screenshots',{recursive:true});
 (async()=>{
- await waitSite('https://hub-google.github.io/FoodiePin/');
+ await waitSite('https://lab-google.github.io/FoodiePin/');
  const browser=await chromium.launch({headless:true});
  const page=await browser.newPage({viewport:{width:1280,height:900},locale:'zh-TW'});
  try{
-   await page.goto('https://hub-google.github.io/FoodiePin/?verify='+Date.now(),{waitUntil:'domcontentloaded'});
+   await page.goto('https://lab-google.github.io/FoodiePin/?verify='+Date.now(),{waitUntil:'domcontentloaded'});
    // Read a real store from the canonical FR source, never inject fake restaurant data.
    const store=await page.evaluate(async()=>{
       const {query}=await import('./js/foodradar-client.js');

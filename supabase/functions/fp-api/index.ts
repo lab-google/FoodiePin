@@ -1,5 +1,5 @@
 import { createClient } from "npm:@supabase/supabase-js@2.119.2";
-const ORIGIN = "https://hub-google.github.io";
+const ORIGIN = "https://lab-google.github.io";
 const BASE = Deno.env.get("SUPABASE_URL")!;
 const PUBLIC_KEY = Deno.env.get("SUPABASE_ANON_KEY")!;
 const ADMIN_KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;

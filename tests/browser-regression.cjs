@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');fs.mkdirSync('screenshots',{recursive:true});
 const waitSite=require('./wait-site.cjs');
 (async()=>{
-  const site='https://hub-google.github.io/FoodiePin/';
+  const site='https://lab-google.github.io/FoodiePin/';
   await waitSite(site);
   const browser=await chromium.launch({headless:true});
   const page=await browser.newPage({viewport:{width:1280,height:900},locale:'zh-TW'});
